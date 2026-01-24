@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation Website</title>
+  <link rel="stylesheet" href="/styles/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero-section" style="background-image: url('img/hero_bg.png')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Приглашаем на нашу свадьбу</p>
+      <h1 class="hero-title">Виктория & Владислав</h1>
+      <p class="hero-date">14 Февраля 2026</p>
+      <div class="hero-location">
+        <p>Краков, Польша</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registry Section -->
+  <section class="registry-section">
+    <div class="container">
+      <h2 class="section-title">Регистрация</h2>
+      
+      <div class="registry-grid">
+        <!-- Left column - Description -->
+        <div class="registry-info">
+          <div class="registry-details">
+            <h3 class="registry-heading">Церемония регистрации</h3>
+            <p class="registry-item"><strong>Место:</strong> Lubelska 27, Krakow, Poland</p>
+            <p class="registry-item"><strong>Дата:</strong> 14 Февраля 2026</p>
+            <p class="registry-item"><strong>Время:</strong> 10:00</p>
+          </div>
+          <p class="registry-description">
+            Мы со свидетелями будем на месте к 9:30 и будем очень рады видеть вас рядом с нами в это время.
+          </p>
+        </div>
+
+        <!-- Right column - Google Maps -->
+        <div class="registry-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2560.6409811845183!2d19.92984535564253!3d50.0742849411838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47165b00e7115c97%3A0x24235ff103d2a894!2sLubelska%2027%2C%2030-003%20Krak%C3%B3w!5e0!3m2!1sru!2spl!4v1769290517088!5m2!1sru!2spl"
+            width="100%"
+            height="100%"
+            style="border: 0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Registry Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photosession Section -->
+  <section class="photosession-section">
+    <div class="container">
+      <h2 class="section-title">Фотосессия</h2>
+    </div>
+    
+    <div class="photosession-blocks">
+      <!-- Krakow Photosession Block -->
+      <div class="photosession-block" style="background-image: url('img/market_bg.jpg');">
+        <div class="photosession-overlay"></div>
+        <div class="photosession-content">
+          <h3>Фотосессия в Кракове</h3>
+          <p>10:30–12:30</p>
+        </div>
+      </div>
+
+      <!-- Tatra Photosession Block -->
+      <div class="photosession-block" style="background-image: url('img/tatra_bg.jpg');">
+        <div class="photosession-overlay"></div>
+        <div class="photosession-content">
+          <h3>Фотосессия в Татрах</h3>
+          <p>13:30–15:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banquet Section -->
+  <section class="banquet-section">
+    <div class="container">
+      <h2 class="section-title">Камерный праздник в горах</h2>
+      
+      <div class="banquet-grid">
+        <!-- Left column - Description -->
+        <div class="banquet-info">
+          <div class="banquet-details">
+            <h3 class="banquet-heading">Камерный праздник в горах</h3>
+            <p class="banquet-item"><strong>Место:</strong> Горный дом в Татрах</p>
+            <p class="banquet-item"><strong>Дата:</strong> 14–16 февраля 2026</p>
+            <p class="banquet-item"><strong>Время:</strong> Вечер до утра</p>
+          </div>
+          <p class="banquet-description">
+            14 февраля нас ждёт тёплый и праздничный вечер в горном доме. Мы остаёмся там до утра 16 февраля — будем готовить гриль, наслаждаться видами и спокойствием.
+            <br><br>
+            В домике нас будет ждать сауна, а на улице — джакузи с видом на зимние горы, поэтому, пожалуйста, возьмите с собой всё необходимое.
+            <br><br>
+            Это зима и горы, так что кроме праздничных нарядов захватите удобную тёплую одежду и комфортную обувь.
+          </p>
+        </div>
+
+        <!-- Right column - Gallery -->
+        <div class="banquet-gallery">
+          <!-- Large Preview Image -->
+          <div class="gallery-preview">
+            <img id="mainGalleryImage" src="img/gallery/slide-1.png" alt="Gallery" />
+          </div>
+
+          <!-- Thumbnails -->
+          <div class="gallery-thumbnails" id="galleryThumbnails">
+            <!-- Thumbnails will be generated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dress Code Section -->
+  <section class="dresscode-section">
+    <div class="container dresscode-container">
+      <h2 class="section-title">Дресскод</h2>
+      
+      <!-- Color Swatches -->
+      <div class="color-swatches" id="colorSwatches">
+        <!-- Color swatches will be generated by JS -->
+      </div>
+
+      <!-- Note -->
+      <div class="dresscode-note">
+        <p>Для вашего удобства и гармонии с образом дня рекомендуем выбрать спокойные цвета: молочный, бежевый, черный, серый, коричневый, а также темные насыщенные оттенки.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

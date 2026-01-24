@@ -1,0 +1,638 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+/* Container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 2rem;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: white;
+  padding-top: 5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 2.5rem;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 4.5rem;
+  }
+}
+
+.hero-date {
+  font-size: 1.875rem;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .hero-date {
+    font-size: 2.25rem;
+  }
+}
+
+.hero-location {
+  margin-top: 2.5rem;
+}
+
+.hero-location p {
+  font-size: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .hero-location p {
+    font-size: 1.875rem;
+  }
+}
+
+/* Registry Section */
+.registry-section {
+  padding: 5rem 1rem;
+}
+
+.registry-section .container {
+  max-width: 1280px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.25rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3rem;
+  }
+}
+
+.registry-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .registry-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.registry-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.registry-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.registry-heading {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.registry-item {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.registry-description {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-top: 1.5rem;
+}
+
+.registry-map {
+  height: 400px;
+  width: 100%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.registry-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Photosession Section */
+.photosession-section {
+  padding: 5rem 0;
+}
+
+.photosession-blocks {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  padding: 0 40px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.photosession-block {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photosession-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.photosession-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+
+.photosession-content h3 {
+  font-size: 1.875rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .photosession-content h3 {
+    font-size: 2.25rem;
+  }
+}
+
+.photosession-content p {
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+@media (min-width: 768px) {
+  .photosession-content p {
+    font-size: 1.5rem;
+  }
+}
+
+/* Banquet Section */
+.banquet-section {
+  padding: 5rem 1rem;
+}
+
+.banquet-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .banquet-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.banquet-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.banquet-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.banquet-heading {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banquet-item {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+.banquet-description {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-top: 1.5rem;
+}
+
+.banquet-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.gallery-preview {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.gallery-thumbnail {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 4px solid transparent;
+}
+
+.gallery-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-thumbnail:hover {
+  opacity: 0.75;
+}
+
+.gallery-thumbnail.active {
+  border-color: #3b82f6;
+  transform: scale(0.95);
+}
+
+/* Dress Code Section */
+.dresscode-section {
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.dresscode-container {
+  max-width: 896px;
+  margin: 0 auto;
+}
+
+.color-swatches {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.color-swatch {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 4px solid white;
+}
+
+@media (min-width: 768px) {
+  .color-swatch {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.dresscode-note {
+  background-color: transparent;
+  border-left: none;
+  padding: 0;
+  border-radius: 0;
+  max-width: none;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.dresscode-note p {
+  font-size: 1.125rem;
+  color: #374151;
+  line-height: 1.8;
+  max-width: 800px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  /* Hero Section */
+  .hero-section {
+    padding: 1rem;
+    min-height: auto;
+  }
+
+  .hero-content {
+    padding-top: 1rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .hero-title {
+    font-size: 1.875rem;
+  }
+
+  .hero-date {
+    font-size: 1rem;
+  }
+
+  /* Registry Section */
+  .registry-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .registry-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .registry-map {
+    min-height: 300px;
+  }
+
+  /* Photosession Section */
+  .photosession-section {
+    padding: 2.5rem 0;
+  }
+
+  .photosession-blocks {
+    padding: 0 1rem;
+    gap: 1.5rem;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .photosession-block {
+    height: 60vh;
+    border-radius: 15px;
+  }
+
+  .photosession-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .photosession-content p {
+    font-size: 0.875rem;
+  }
+
+  /* Banquet Section */
+  .banquet-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .banquet-grid {
+    gap: 1.5rem;
+  }
+
+  .banquet-heading {
+    font-size: 1.25rem;
+  }
+
+  .banquet-item {
+    font-size: 0.95rem;
+  }
+
+  .banquet-description {
+    font-size: 0.9rem;
+  }
+
+  .gallery-preview {
+    aspect-ratio: 16 / 9;
+  }
+
+  .gallery-thumbnails {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Dress Code Section */
+  .dresscode-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .dresscode-note {
+    min-height: auto;
+    padding: 1rem;
+  }
+
+  .dresscode-note p {
+    font-size: 0.95rem;
+    max-width: none;
+  }
+
+  .color-swatch {
+    width: 50px;
+    height: 50px;
+  }
+
+  .color-swatches {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Base Typography */
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    padding: 0.5rem;
+  }
+
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .hero-date {
+    font-size: 0.875rem;
+  }
+
+  /* Registry Section */
+  .registry-grid {
+    gap: 1rem;
+  }
+
+  .registry-map {
+    min-height: 250px;
+  }
+
+  .registry-details {
+    gap: 0.25rem;
+  }
+
+  .registry-item {
+    font-size: 0.85rem;
+  }
+
+  /* Photosession Section */
+  .photosession-blocks {
+    padding: 0 0.75rem;
+    gap: 1rem;
+  }
+
+  .photosession-block {
+    height: 50vh;
+    border-radius: 10px;
+  }
+
+  .photosession-content h3 {
+    font-size: 1rem;
+  }
+
+  .photosession-content p {
+    font-size: 0.75rem;
+  }
+
+  /* Banquet Section */
+  .banquet-details {
+    gap: 0.25rem;
+  }
+
+  .banquet-heading {
+    font-size: 1rem;
+  }
+
+  .banquet-item {
+    font-size: 0.85rem;
+  }
+
+  .banquet-description {
+    font-size: 0.8rem;
+    margin-top: 1rem;
+  }
+
+  .gallery-thumbnails {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .gallery-thumbnail {
+    border-radius: 0.25rem;
+  }
+
+  /* Dress Code Section */
+  .dresscode-note p {
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .color-swatch {
+    width: 40px;
+    height: 40px;
+  }
+
+  .color-swatches {
+    gap: 0.75rem;
+    margin: 1rem 0;
+  }
+}
