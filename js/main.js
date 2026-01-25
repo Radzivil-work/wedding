@@ -9,10 +9,10 @@ const galleryImages = [
 // Dress code colors data
 const dressCodeColors = [
   "#F5F5F0",
-  "#D4B8A1",
+  "#B89B7E",
   "#000000",
   "#808080",
-  "#8B6F47",
+  "#6F5835",
   "#2C3E50"
 ];
 
