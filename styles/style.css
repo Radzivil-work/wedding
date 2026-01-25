@@ -40,11 +40,29 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-size: cover;
-  background-position: center;
+  background-color: #000000;
+  background-size: 60%;
+  background-position: center 20%;
   background-repeat: no-repeat;
+  background-attachment: fixed;
   position: relative;
   padding: 2rem;
+  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    background-attachment: scroll;
+    min-height: 80vh;
+    padding: 1.5rem 1rem;
+    background-size: 85%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-section {
+    background-attachment: scroll;
+  }
 }
 
 .hero-overlay {
@@ -543,6 +561,7 @@ p {
   /* Hero Section */
   .hero-section {
     padding: 0.5rem;
+    min-height: 380px;
   }
 
   .hero-title {
